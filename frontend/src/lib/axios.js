@@ -1,0 +1,9 @@
+import axios from 'axios'
+
+const axiosInstance=axios.create({
+    baseURL:import.meta.mode==="deveopment"?"http://localhost:4500/api":"/api",
+    withCredentials:true
+})
+
+
+export default axiosInstance
